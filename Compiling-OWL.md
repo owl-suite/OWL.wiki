@@ -1,0 +1,49 @@
+Prerequisites:
+--------------
+1. C++11 or above
+2. Message Passing Interface (MPI) 2.0 or above
+
+Optional:
+1. [Quantum Espresso (QE)](https://www.quantum-espresso.org/) (for owl-qe)
+2. [Locally Self-consistent Multiple Scattering (LSMS)](https://github.com/mstsuite/lsms) (for owl-lsms)
+
+Build steps:
+------------
+**1. Download OWL's source code:**
+```
+git clone https://github.com/yingwaili/OWL.git
+```
+
+**2. Choose a suitable architecture file and create a soft link to `architecture.inc`.**
+
+For example, on a Linux machine:
+```
+ln -s architecture/generic architecture.inc
+``` 
+
+On a Mac computer:
+```
+ln -s architecture/mac_osx architecture.inc
+``` 
+Other architectures can be found in the `architecture/` folder.
+
+**3. Compile different flavors of OWL:**
+*  Standalone OWL:
+```
+make owl
+```
+* OWL interfacing with Quantum Espresso (QE):
+1. [Download and compile Quantum Espresso](https://code.ornl.gov/OWL-QE/OWL-QE/wikis/Compilation/Compiling-Quantum-Espresso).
+2. Link the QE installation to the `quantum_espresso` link in the root directory:
+```
+ln -s [Path to your Quantum Espresso directory] quantum_espresso
+```
+
+3. Compile the code with QE interface enabled:
+```
+make owl-qe
+```
+
+Building OWL interfacing with Locally Self-consistent Multiple Scattering (LSMS):
+---------------------------------------------------------------------------------
+Capability coming soon.
