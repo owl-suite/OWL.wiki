@@ -18,7 +18,7 @@ git clone https://github.com/yingwaili/OWL.git
 
 For example, on a Linux machine:
 ```
-ln -s architecture/generic architecture.inc
+ln -s architecture/generic_linux architecture.inc
 ``` 
 
 On a Mac computer:
