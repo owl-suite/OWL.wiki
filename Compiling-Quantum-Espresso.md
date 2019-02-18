@@ -11,6 +11,6 @@ cd external_codes
 Notes:
 ------
 * The script assumes working C and Fortran compilers with MPI enabled, i.e., `mpicc`, `mpif77`, and `mpif90`. If the compilers are different, change the compilers in the `./configure ...` line in the script accordingly. This line calls Quantum Espresso's `configure` script to configure the build system.
-* Some useful links:
-  [Configuring Quantum Espresso](https://www.quantum-espresso.org/Doc/user_guide/node10.html)
-  [Input file descriptions](https://www.quantum-espresso.org/Doc/INPUT_PW.html#restart_mode)
+* Some useful links:<br>
+  * [Configuring Quantum Espresso](https://www.quantum-espresso.org/Doc/user_guide/node10.html)<br>
+  * [Input file descriptions](https://www.quantum-espresso.org/Doc/INPUT_PW.html#restart_mode)
