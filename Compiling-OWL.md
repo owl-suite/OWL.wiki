@@ -11,7 +11,7 @@ Build steps:
 ------------
 **1. Download OWL's source code:**
 ```
-git clone https://github.com/yingwaili/OWL.git
+git clone https://github.com/owl-suite/OWL.git
 ```
 
 **2. Choose a suitable architecture file and create a soft link to `architecture.inc`.**
