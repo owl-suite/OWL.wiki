@@ -1,6 +1,6 @@
 Prerequisites:
 --------------
-1. C++11 or above
+1. C++17 or above
 2. Message Passing Interface (MPI) 2.0 or above
 
 Optional:
