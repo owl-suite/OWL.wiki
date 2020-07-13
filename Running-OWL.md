@@ -2,5 +2,5 @@
 
 2. To start a simulation, execute 
 ```
-owl owl.input
+./owl owl.input
 ```
