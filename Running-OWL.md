@@ -25,7 +25,12 @@ Restarting a simulation
 
 1. Change the `restartFlag` field in the input file `owl.input` to `1`.
 
-2. OWL will look for the following checkpoint files to pick up from the previous run:
+2. Execute OWL using the same command as above:
+```
+mpirun -np 1 ./owl owl.input
+```
+
+3. OWL will look for the following checkpoint files to pick up from the previous run:
 
 * **`[algorithm]_checkpoint.dat`**: This file contains information about where OWL stops in the previous run. File name is different for different algorithms, e.g.: `metropolis_checkpoint.dat` for Metropolis sampling; `hist_dos_checkpoint.dat` for Wang-Landau sampling. If this file is missing, OWL will start a new simulation. Do NOT change the name of this checkpoint file.
 
