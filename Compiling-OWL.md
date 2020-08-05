@@ -14,7 +14,12 @@ Build steps:
 git clone https://github.com/owl-suite/OWL.git
 ```
 
-**2. Choose a suitable architecture file and create a soft link to `architecture.inc`.**
+**2. Remove any previous `architecture.inc` file:**
+```
+rm architecture.inc
+```
+
+**3. Choose a suitable architecture file and create a soft link to `architecture.inc`.**
 
 For example, on a Linux machine:
 ```
@@ -25,6 +30,12 @@ On a Mac computer:
 ```
 ln -s architecture/mac_osx architecture.inc
 ``` 
+
+On a NERSC machine (e.g. Cori or Edison):
+```
+ln -s architecture/nersc architecture.inc
+``` 
+
 Other architectures can be found in the `architecture/` folder.
 
 **3. Compile different flavors of OWL:**
