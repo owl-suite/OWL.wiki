@@ -39,11 +39,13 @@ ln -s architecture/nersc architecture.inc
 Other architectures can be found in the `architecture/` folder.
 
 **3. Compile different flavors of OWL:**
-*  Standalone OWL:
+*  To compile a standalone code:
 ```
 make owl
 ```
-* OWL interfacing with Quantum Espresso (QE):
+An executable `owl` will be resulted in the `bin` directory. This executable can be used for simulating standard spin models and user-defined crystal structures.
+
+* To compile OWL interfacing with Quantum Espresso (QE):
 1. [Download and compile Quantum Espresso](https://code.ornl.gov/OWL-QE/OWL-QE/wikis/Compilation/Compiling-Quantum-Espresso).
 2. Link the QE installation to the `quantum_espresso` link in the root directory:
 ```
@@ -54,6 +56,8 @@ ln -s [Path to your Quantum Espresso directory] quantum_espresso
 ```
 make owl-qe
 ```
+An executable `owl-qe` will be resulted in the `bin` directory. This executable can be used for performing simulations using Quantum Espresso to calculate the energies and other physical properties of interest.
+
 
 Building OWL interfacing with Locally Self-consistent Multiple Scattering (LSMS):
 ---------------------------------------------------------------------------------
